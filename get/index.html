@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get MedNotes</title>
+<meta name="description" content="MedNotes — annotate PDFs and keep several books open side by side. Free on the App Store and Google Play.">
+<script>
+  // Phones go straight to their own store; everyone else picks below.
+  var ua = navigator.userAgent, ios = "https://apps.apple.com/app/id6775783597",
+      play = "https://play.google.com/store/apps/details?id=com.maytham.mednotes";
+  if (/Android/i.test(ua)) location.replace(play);
+  else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) location.replace(ios);
+</script>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 560px; margin: 0 auto; padding: 72px 22px; text-align: center; color: #1d1d1f; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #000; } }
+  h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.5px; }
+  p { margin: 0 0 28px; opacity: .75; }
+  a.btn { display: block; margin: 12px auto; max-width: 300px; padding: 14px 18px; border-radius: 14px;
+          background: #0c7e96; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+  <h1>MedNotes</h1>
+  <p>Annotate PDFs and keep several books open side by side. Free.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6775783597">Get it for iPhone and iPad</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.maytham.mednotes">Get it for Android</a>
+</body>
+</html>
